@@ -236,7 +236,7 @@
     return groups.filter(g => Object.keys(g.stats).length >= 3);
   }
 
-  function splitList(s) { return String(s || '').split(/[、,，・/／]+/).map(x => x.trim()).filter(Boolean); }
+  function splitList(s) { return String(s || '').split(/[、,，・･/／]+/).map(x => x.trim()).filter(Boolean); }
 
   function itemsToSkills(sec) {
     return sec.items.map(it => {
